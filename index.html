@@ -227,7 +227,7 @@
       setStatus('<span class="spinner"></span>Converting…');
       resultEl.classList.remove("show");
       try {
-        const res = await fetch("/api/convert", {
+        const res = await fetch("/api", {
           method: "POST",
           headers: { "x-filename": encodeURIComponent(selectedFile.name) },
           body: selectedFile,
