@@ -1,0 +1,7 @@
+# MarkItDown with the document-conversion extras that fit Vercel's serverless
+# size/runtime limits. Excludes audio-transcription (needs an ffmpeg binary) and
+# the Azure extras (external service + credentials).
+#
+# Covers: PDF, DOCX, PPTX, XLSX, XLS, Outlook .msg, plus HTML/CSV/JSON/XML/ZIP/EPub
+# which are handled by MarkItDown's core dependencies.
+markitdown[docx,pptx,xlsx,xls,pdf,outlook]
